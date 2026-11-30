@@ -1,6 +1,6 @@
 # Hassan Tantawy — Portfolio
 
-My personal portfolio site: who I am, what I build, and where to find me.
+My personal portfolio: who I am, what I build, and where to find me.
 
 **Live:** https://hassantantawy-dev.github.io/portfolio-project/
 
@@ -8,29 +8,29 @@ My personal portfolio site: who I am, what I build, and where to find me.
 
 | Section | Content |
 | :--- | :--- |
-| Hero | Name, role, and short intro |
-| Skills | The stack I work with day to day |
-| Projects | Selected work with links |
-| Education | Computer Science, Zagazig University |
-| Work Experience | Training and internships |
-| Services | What I can be hired for |
-| Contact | Email, LinkedIn, and social links |
+| Hero | Name, role and a short intro |
+| Work | Six shipped projects with live and repository links |
+| About | Background, focus and education |
+| Skills | The stack I use day to day |
+| Experience | Internships and training, plus education |
+| Contact | Email, phone, GitHub, LinkedIn — and a working form |
+
+The CV linked from the header and footer is a one-page, ATS-friendly PDF served from this repository.
 
 ## Built with
 
-- **HTML5** and semantic markup
-- **CSS3** with custom stylesheets on top of **Bootstrap 5** and **MDB**
-- **JavaScript** for interactions, plus **WOW.js** and **Animate.css** for scroll animations
-- **Font Awesome** icons, self-hosted webfonts
+- **HTML5** with semantic markup and no framework
+- **CSS3** — one hand-written stylesheet, custom properties, light and dark themes via `data-theme`
+- **Vanilla JavaScript** — theme persistence, scroll progress, active-section nav, reveal-on-scroll and form validation
+- **EmailJS** for the contact form, **Google Fonts** for Inter / Sora / JetBrains Mono
 
-No build step and no framework — it's a single static page.
+No build step, no bundler, no dependencies to install.
 
 ## Run it locally
 
 ```bash
 git clone https://github.com/HassanTantawy-dev/portfolio-project.git
 cd portfolio-project
-# open index.html in your browser, or serve it:
 python -m http.server 8000
 ```
 
@@ -39,16 +39,18 @@ Then open `http://localhost:8000`.
 ## Structure
 
 ```
-index.html          the whole page
-css/                bootstrap, mdb, animate, font awesome, custom styles
-js/                 jquery, bootstrap/mdb bundles, wow.js, main logic
-img/                screenshots and project previews
-webfonts/           icon fonts
+index.html                  the whole page
+Hassan_Tantawy_CV.pdf       one-page CV
+css/site.css                all styles — tokens, layout, components, responsive
+js/site.js                  theme, nav, scroll, reveal and contact form
+img/                        portrait and project previews
 ```
 
 ## Notes
 
-The site is deployed with **GitHub Pages** from the `main` branch, so every push to `main` goes live.
+- Deployed with **GitHub Pages** from `main` — every push to `main` goes live.
+- The theme follows the operating system on first visit and remembers the visitor's choice afterwards.
+- The site respects `prefers-reduced-motion`.
 
 ---
 

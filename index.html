@@ -4,410 +4,551 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Font awesome -->
-    <link rel="stylesheet" href="css/all.min.css" />
-    <!-- bootstrap file -->
-    <link rel="stylesheet" href="css/bootstrap.min.css" />
-    <!-- animate css file -->
-    <link rel="stylesheet" href="css/animate.min.css">
-    <!-- style file -->
-    <link rel="stylesheet" href="css/style2.css?v=20260628" />
-    <!-- new styles -->
-    <link rel="stylesheet" href="css/new-styles.css?v=20261127" />
-    <meta name="description" content="Hassan Tantawy - Frontend Developer Portfolio. HTML, CSS, JavaScript, React, Bootstrap, PHP, Laravel." />
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <title>Hassan Tantawy | Portfolio</title>
+    <title>Hassan Tantawy — Full-Stack Web Developer</title>
+    <meta name="description"
+        content="Hassan Tantawy — full-stack web developer. React, Laravel and MySQL. Third-year Computer Science student at Zagazig University, NASA Space Apps 2026 participant." />
+    <meta name="theme-color" content="#070b16" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css?v=1" />
 </head>
 
 <body>
-    <!-- Scroll Progress Indicator -->
-    <div class="scroll-progress-container">
-        <div class="scroll-progress-bar" id="scrollProgress"></div>
-    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
 
-    <!-- start nav section  -->
+    <header class="nav" id="nav">
+        <div class="wrap nav__inner">
+            <a class="brand" href="#top" aria-label="Hassan Tantawy — home">
+                <span class="brand__mark">HT</span>
+                <span class="brand__name">Hassan Tantawy</span>
+            </a>
 
-    <nav class="navbar navbar-expand-lg navbar-light">
-        <div class="container">
-            <a class="navbar-brand animate__animated animate__fadeInLeftBig" href="#">Hassan Tantawy</a>
-
-            <div class="navbar-actions">
-                <button id="darkModeToggle" class="btn btn-outline-dark theme-toggle" type="button"
-                    aria-label="Switch to dark mode" title="Toggle dark mode">
-                    <span class="theme-icon" aria-hidden="true">☾</span>
-                </button>
-
-                <button class="navbar-toggler collapsed" type="button" data-toggle="collapse"
-                    data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                    aria-label="Toggle navigation">
-                    <span class="icon-bar top-bar"></span>
-                    <span class="icon-bar middle-bar"></span>
-                    <span class="icon-bar bottom-bar"></span>
-                </button>
-            </div>
-
-            <div class="collapse navbar-collapse links" id="navbarSupportedContent">
+            <nav class="nav__links" id="navLinks" aria-label="Main">
+                <a href="#work">Work</a>
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
-                <a href="#project">Projects</a>
-                <a href="Hassan_Tantawy_CV.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
-                <a href="#footer">Contact</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav__actions">
+                <a class="btn btn--ghost btn--sm" href="Hassan_Tantawy_CV.pdf" target="_blank"
+                    rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path
+                            d="M14 3H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7l-4-4Zm0 1.5L16.5 7H14V4.5ZM9 12h6M9 16h6M9 8h2" />
+                    </svg>
+                    CV
+                </a>
+                <button class="theme" id="themeToggle" type="button" aria-label="Switch theme" title="Switch theme">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="ico ico--sun">
+                        <circle cx="12" cy="12" r="4.2" />
+                        <path
+                            d="M12 2.6v2.2M12 19.2v2.2M4.3 4.3l1.6 1.6M18.1 18.1l1.6 1.6M2.6 12h2.2M19.2 12h2.2M4.3 19.7l1.6-1.6M18.1 5.9l1.6-1.6" />
+                    </svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="ico ico--moon">
+                        <path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.4 8.4 0 1 0 10.5 10.5Z" />
+                    </svg>
+                </button>
+                <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">
+                    <span></span><span></span>
+                </button>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <!-- End nav section  -->
+    <main id="top">
+        <!-- Hero -->
+        <section class="hero wrap">
+            <div class="hero__text">
+                <p class="eyebrow"><span class="dot"></span> Full-Stack Web Developer · Bilbeis, Egypt</p>
+                <h1>I build web products<br /><span class="grad">end to end.</span></h1>
+                <p class="lead">
+                    Third-year Computer Science student at Zagazig University. I take an idea from an empty repo to
+                    a deployed URL — a React interface, a Laravel API, a MySQL schema, and the details users
+                    actually feel.
+                </p>
+                <div class="hero__cta">
+                    <a class="btn btn--primary" href="#work">
+                        View my work
+                        <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M5 12h13M12 5l7 7-7 7" /></svg>
+                    </a>
+                    <a class="btn btn--line" href="https://github.com/HassanTantawy-dev" target="_blank"
+                        rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" class="ico ico--fill">
+                            <path
+                                d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                        </svg>
+                        GitHub
+                    </a>
+                </div>
+                <p class="hero__meta">Open to internships and junior full-stack roles.</p>
+            </div>
 
-    <!-- start about section  -->
+            <div class="hero__media">
+                <div class="portrait">
+                    <img src="img/WhatsApp Image 2026-01-21 at 4.30.54 PM.jpeg" alt="Hassan Tantawy" />
+                </div>
+                <div class="portrait__badge">
+                    <span class="pulse"></span>
+                    Available for work
+                </div>
+            </div>
+        </section>
 
-    <main class="About" id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-8 mt-5">
-                    <h2 class="p-2">Hassan Tantawy</h2>
-                    <h4 class="p-2">🚀 Frontend Developer | HTML, CSS, JS, Bootstrap, React | PHP, SQL, Laravel</h4>
-                    <p class="p-2">
-                        I build clean and responsive user interfaces using HTML, CSS, JavaScript, Bootstrap, and
-                        React.<br />
-                        I also work with PHP, SQL and Laravel to support frontend-driven applications.<br />
-                        Focused on performance, accessibility, and polished experiences.
+        <!-- Stats -->
+        <section class="stats wrap" aria-label="Quick facts">
+            <div class="stat"><strong>6</strong><span>projects shipped</span></div>
+            <div class="stat"><strong>2</strong><span>internships</span></div>
+            <div class="stat"><strong>2026</strong><span>NASA Space Apps</span></div>
+            <div class="stat"><strong>3.4</strong><span>GPA / 4.0</span></div>
+        </section>
+
+        <!-- Work -->
+        <section class="section wrap" id="work">
+            <div class="section__head">
+                <p class="eyebrow">Selected work</p>
+                <h2>Things I built and shipped</h2>
+                <p class="section__sub">Six projects — from a NASA hackathon console to a storefront that is live
+                    right now.</p>
+            </div>
+
+            <div class="cards">
+                <!-- AstroSync -->
+                <article class="card card--feature">
+                    <div class="cover cover--astro" aria-hidden="true">
+                        <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+                            <defs>
+                                <radialGradient id="g1" cx="50%" cy="45%" r="65%">
+                                    <stop offset="0%" stop-color="#2b6bff" stop-opacity=".55" />
+                                    <stop offset="100%" stop-color="#0a1024" stop-opacity="0" />
+                                </radialGradient>
+                            </defs>
+                            <rect width="400" height="240" fill="#0a1024" />
+                            <rect width="400" height="240" fill="url(#g1)" />
+                            <g fill="none" stroke="#8fb4ff" stroke-opacity=".55">
+                                <ellipse cx="200" cy="120" rx="120" ry="46" />
+                                <ellipse cx="200" cy="120" rx="82" ry="30" />
+                                <circle cx="200" cy="120" r="26" stroke-opacity=".9" />
+                            </g>
+                            <circle cx="308" cy="103" r="4" fill="#8fb4ff" />
+                            <circle cx="120" cy="139" r="3" fill="#5df0d0" />
+                            <g stroke="#5df0d0" stroke-opacity=".5" fill="none">
+                                <path d="M108 196h44l14-14h30" />
+                            </g>
+                        </svg>
+                        <span class="cover__tag">NASA Space Apps 2026</span>
+                    </div>
+                    <div class="card__body">
+                        <h3>AstroSync</h3>
+                        <p>Astronaut health-monitoring console: per-crew baselines, deviation alerts, and a cited
+                            source behind every clinical threshold.</p>
+                        <ul class="tags">
+                            <li>React 19</li>
+                            <li>TypeScript</li>
+                            <li>tRPC</li>
+                            <li>Drizzle</li>
+                            <li>MySQL</li>
+                        </ul>
+                        <div class="card__links">
+                            <a href="https://github.com/HassanTantawy-dev/AstroSync" target="_blank"
+                                rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- AI Resume Builder -->
+                <article class="card">
+                    <div class="cover cover--resume" aria-hidden="true">
+                        <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+                            <rect width="400" height="240" fill="#131a2e" />
+                            <rect x="132" y="42" width="136" height="176" rx="8" fill="#f8fafc" opacity=".96" />
+                            <g fill="#c3cde0">
+                                <rect x="150" y="62" width="58" height="8" rx="4" />
+                                <rect x="150" y="90" width="100" height="5" rx="2.5" />
+                                <rect x="150" y="104" width="88" height="5" rx="2.5" />
+                                <rect x="150" y="126" width="100" height="5" rx="2.5" />
+                                <rect x="150" y="140" width="74" height="5" rx="2.5" />
+                                <rect x="150" y="162" width="100" height="5" rx="2.5" />
+                                <rect x="150" y="176" width="60" height="5" rx="2.5" />
+                            </g>
+                            <rect x="150" y="84" width="46" height="2.5" rx="1.2" fill="#22b8a6" />
+                        </svg>
+                    </div>
+                    <div class="card__body">
+                        <h3>AI Resume Builder</h3>
+                        <p>Form-based resume builder with live preview and print-ready A4 export — dynamic file
+                            naming and page-break protection included.</p>
+                        <ul class="tags">
+                            <li>React</li>
+                            <li>JavaScript</li>
+                            <li>Bootstrap</li>
+                        </ul>
+                        <div class="card__links">
+                            <a href="https://github.com/HassanTantawy-dev/ai-resume-builder" target="_blank"
+                                rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Courses Platform -->
+                <article class="card">
+                    <div class="cover">
+                        <img src="img/White Minimalist Learning Platform Facebook Ad.png"
+                            alt="Courses Platform preview" loading="lazy" />
+                    </div>
+                    <div class="card__body">
+                        <h3>Courses Platform</h3>
+                        <p>E-learning platform with a course catalogue, categories, course pages, reviews, cart and
+                            checkout. Built with a teammate.</p>
+                        <ul class="tags">
+                            <li>React 19</li>
+                            <li>React Router 7</li>
+                            <li>Axios</li>
+                            <li>Context</li>
+                        </ul>
+                        <div class="card__links">
+                            <a href="https://github.com/HassanTantawy-dev/Courses-platform" target="_blank"
+                                rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Luli Kids -->
+                <article class="card">
+                    <div class="cover">
+                        <img src="img/E-Commerce Facebook Ad 1.png" alt="Luli Kids storefront preview" loading="lazy" />
+                    </div>
+                    <div class="card__body">
+                        <h3>Luli Kids — E-Commerce</h3>
+                        <p>Kids' clothing store with catalogue, cart, wishlist and account pages, deployed on GitHub
+                            Pages.</p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>Bootstrap</li>
+                        </ul>
+                        <div class="card__links">
+                            <a href="https://hassantantawy-dev.github.io/E-Commerce/" target="_blank"
+                                rel="noopener noreferrer">Live site <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/HassanTantawy-dev/E-Commerce" target="_blank"
+                                rel="noopener noreferrer">Repository</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Smart Clinic -->
+                <article class="card">
+                    <div class="cover">
+                        <img src="img/Blue & Orange Modern Medical Clinic Desktop Prototype.png"
+                            alt="Smart Clinic System preview" loading="lazy" />
+                    </div>
+                    <div class="card__body">
+                        <h3>Smart Clinic System</h3>
+                        <p>Clinic management system: appointment booking, doctor schedules and patient records on a
+                            normalized MySQL schema.</p>
+                        <ul class="tags">
+                            <li>PHP</li>
+                            <li>MySQL</li>
+                            <li>Bootstrap</li>
+                            <li>MVC</li>
+                        </ul>
+                        <div class="card__links">
+                            <a href="https://github.com/HassanTantawy-dev/NTI_Final_Project" target="_blank"
+                                rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Portfolio -->
+                <article class="card">
+                    <div class="cover cover--site" aria-hidden="true">
+                        <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+                            <rect width="400" height="240" fill="#0d1424" />
+                            <rect x="52" y="46" width="296" height="164" rx="10" fill="#111a2d" stroke="#24314f" />
+                            <rect x="52" y="46" width="296" height="22" rx="10" fill="#16203a" />
+                            <g fill="#33415e">
+                                <circle cx="68" cy="57" r="4" />
+                                <circle cx="82" cy="57" r="4" />
+                                <circle cx="96" cy="57" r="4" />
+                            </g>
+                            <g fill="#1d2a45">
+                                <rect x="68" y="84" width="120" height="10" rx="5" />
+                                <rect x="68" y="102" width="180" height="6" rx="3" />
+                                <rect x="68" y="116" width="150" height="6" rx="3" />
+                            </g>
+                            <rect x="68" y="136" width="64" height="18" rx="9" fill="#2f5cff" />
+                            <g fill="#1d2a45">
+                                <rect x="68" y="166" width="76" height="30" rx="6" />
+                                <rect x="152" y="166" width="76" height="30" rx="6" />
+                                <rect x="236" y="166" width="76" height="30" rx="6" />
+                            </g>
+                            <circle cx="300" cy="96" r="26" fill="#1f2c47" stroke="#2f5cff" stroke-opacity=".6" />
+                        </svg>
+                    </div>
+                    <div class="card__body">
+                        <h3>Personal Portfolio</h3>
+                        <p>This site — responsive single page with dark mode, scroll progress, and a working contact
+                            form.</p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <div class="card__links">
+                            <a href="https://hassantantawy-dev.github.io/portfolio-project/" target="_blank"
+                                rel="noopener noreferrer">Live site <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/HassanTantawy-dev/portfolio-project" target="_blank"
+                                rel="noopener noreferrer">Repository</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="section section--alt" id="about">
+            <div class="wrap grid-2">
+                <div>
+                    <p class="eyebrow">About</p>
+                    <h2>I care about the parts people don't see</h2>
+                </div>
+                <div class="about__text">
+                    <p>
+                        I'm a third-year Computer Science student at the Faculty of Computers and Information,
+                        Zagazig University, and a full-stack web developer working in the JavaScript and PHP
+                        ecosystems.
                     </p>
-                    <div class="icon">
-                        <a href="https://www.linkedin.com/in/hassan-tantawy-39ab27363?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
-                            target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-                            <i class="fa-brands fa-linkedin"></i>
-                        </a>
-                        <a href="https://github.com/HassanTantawy-dev" target="_blank" rel="noopener noreferrer"
-                            aria-label="GitHub profile">
-                            <i class="fa-brands fa-github"></i>
-                        </a>
-                        <a href="mailto:eng.hassantantawy@gmail.com" aria-label="Send email">
-                            <i class="fa-solid fa-envelope"></i>
-                        </a>
-                        <a href="https://wa.me/201229604243" target="_blank" rel="noopener noreferrer"
-                            aria-label="Chat on WhatsApp">
-                            <i class="fa-brands fa-whatsapp"></i>
-                        </a>
-                        <a href="Hassan_Tantawy_CV.pdf" target="_blank" rel="noopener noreferrer" aria-label="View CV">
-                            <i class="fa-solid fa-file"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="col-md-4 image-contain">
-                    <img src="img/WhatsApp Image 2026-01-21 at 4.30.54 PM.jpeg" alt="my Image" class="mt-5" />
+                    <p>
+                        Most of what I know comes from building: six projects, two internships, and a lot of
+                        debugging. I like the part of the work that gets skipped — getting the data model right,
+                        keeping the interface fast, and actually finishing, so there is a link a real person can
+                        open.
+                    </p>
+                    <dl class="facts">
+                        <div><dt>Focus</dt><dd>React · Laravel · MySQL</dd></div>
+                        <div><dt>Based in</dt><dd>Bilbeis, Ash-Sharqia, Egypt</dd></div>
+                        <div><dt>Education</dt><dd>B.Sc. Computer Science, 2023 – 2027</dd></div>
+                        <div><dt>Languages</dt><dd>Arabic (native) · English (professional)</dd></div>
+                    </dl>
                 </div>
             </div>
-        </div>
-    </main>
+        </section>
 
-    <!-- End about section  -->
+        <!-- Skills -->
+        <section class="section wrap" id="skills">
+            <div class="section__head">
+                <p class="eyebrow">Toolkit</p>
+                <h2>What I work with</h2>
+                <p class="section__sub">The tools I use daily, and the fundamentals behind them.</p>
+            </div>
 
-    <!-- start skills section -->
-
-    <section class="skills-section my-5 wow animate__animated animate__fadeInUp" id="skills">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12 mt-5">
-                    <h2 class="text-center mb-5 wow animate__animated animate__fadeInUp">Skills</h2>
+            <div class="skills">
+                <div class="skills__group">
+                    <h3>Frontend</h3>
+                    <ul class="chips">
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                                alt="" loading="lazy" />React 19</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                                alt="" loading="lazy" />JavaScript</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
+                                alt="" loading="lazy" />Tailwind</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+                                alt="" loading="lazy" />Bootstrap</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                                alt="" loading="lazy" />HTML5</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                                alt="" loading="lazy" />CSS3</li>
+                    </ul>
                 </div>
-                <div class="col-12">
-                    <div class="skills-grid">
-                        <div class="skill-card wow animate__animated animate__fadeInUp">
-                            <img src="img/html-5.png" alt="HTML">
-                            <h4>HTML</h4>
-                        </div>
-                        <div class="skill-card wow animate__animated animate__fadeInUp">
-                            <img src="img/css-3.png" alt="CSS">
-                            <h4>CSS</h4>
-                        </div>
-                        <div class="skill-card wow animate__animated animate__fadeInUp">
-                            <img src="img/java-script.png" alt="JavaScript">
-                            <h4>JavaScript</h4>
-                        </div>
-                        <div class="skill-card wow animate__animated animate__fadeInUp">
-                            <img src="img/bootstrap.png" alt="Bootstrap">
-                            <h4>Bootstrap</h4>
-                        </div>
-                        <div class="skill-card wow animate__animated animate__fadeInUp">
-                            <img src="img/science.png" alt="React">
-                            <h4>React</h4>
-                        </div>
-                        <div class="skill-card wow animate__animated animate__fadeInUp">
-                            <img src="img/responsive-design.png" alt="Responsive Design">
-                            <h4>Responsive Design</h4>
-                        </div>
-                        <div class="skill-card wow animate__animated animate__fadeInUp">
-                            <span class="skill-icon">🐘</span>
-                            <h4>PHP</h4>
-                        </div>
-                        <div class="skill-card wow animate__animated animate__fadeInUp">
-                            <span class="skill-icon">✨</span>
-                            <h4>Laravel</h4>
-                        </div>
-                        <div class="skill-card wow animate__animated animate__fadeInUp">
-                            <span class="skill-icon">🗄️</span>
-                            <h4>SQL</h4>
-                        </div>
-                        <div class="skill-card wow animate__animated animate__fadeInUp">
-                            <img src="img/c-.png" alt="C++">
-                            <h4>C++</h4>
-                        </div>
-                        <div class="skill-card wow animate__animated animate__fadeInUp">
-                            <img src="img/problem-solving.png" alt="Problem Solving">
-                            <h4>Problem Solving</h4>
-                        </div>
-                    </div>
+
+                <div class="skills__group">
+                    <h3>Backend &amp; data</h3>
+                    <ul class="chips">
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt=""
+                                loading="lazy" />PHP</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg"
+                                alt="" loading="lazy" />Laravel</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt=""
+                                loading="lazy" />MySQL</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+                                alt="" loading="lazy" />REST APIs</li>
+                        <li>MVC</li>
+                        <li>OOP</li>
+                    </ul>
+                </div>
+
+                <div class="skills__group">
+                    <h3>Languages &amp; CS</h3>
+                    <ul class="chips">
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
+                                alt="" loading="lazy" />C++</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                                alt="" loading="lazy" />Python</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt=""
+                                loading="lazy" />Java</li>
+                        <li>Data Structures</li>
+                        <li>Algorithms</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+
+                <div class="skills__group">
+                    <h3>Tools</h3>
+                    <ul class="chips">
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt=""
+                                loading="lazy" />Git</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+                                alt="" loading="lazy" />GitHub</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+                                alt="" loading="lazy" />VS Code</li>
+                        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"
+                                alt="" loading="lazy" />Postman</li>
+                    </ul>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- end skills section -->
-
-    <!-- start project section -->
-
-    <section class="project-section my-5 wow animate__animated animate__fadeInUp" id="project">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12">
-                    <h2 class="text-center mb-5 wow animate__animated animate__fadeInUp">Projects</h2>
+        <!-- Experience -->
+        <section class="section section--alt" id="experience">
+            <div class="wrap">
+                <div class="section__head">
+                    <p class="eyebrow">Experience</p>
+                    <h2>Where I trained</h2>
                 </div>
-                <div class="col-12">
-                    <div class="projects-grid">
-                        <div class="project-card wow animate__animated animate__fadeInUp">
-                            <a href="https://github.com/HassanTantawy-dev/E-Commerce" class="project-link">
-                                <img src="img/E-Commerce Facebook Ad 1.png" alt="E-Commerce">
-                            </a>
-                            <div class="project-body">
-                                <h4>E-Commerce</h4>
-                                <p>A clean and responsive e-commerce website focused on usability and performance.</p>
-                                <div class="tech-tags">
-                                    <span>HTML</span>
-                                    <span>CSS</span>
-                                    <span>JavaScript</span>
-                                    <span>Bootstrap</span>
-                                </div>
-                            </div>
+
+                <ol class="timeline">
+                    <li>
+                        <div class="timeline__meta">
+                            <span class="timeline__date">May 2026 — Jun 2026</span>
+                            <span class="timeline__place">National Telecommunication Institute (NTI)</span>
                         </div>
-                        <div class="project-card wow animate__animated animate__fadeInUp">
-                            <a href="https://github.com/HassanTantawy-dev/Courses-platform" class="project-link">
-                                <img src="img/White Minimalist Learning Platform Facebook Ad.png" alt="Landing Page">
-                            </a>
-                            <div class="project-body">
-                                <h4>Courses-platform</h4>
-                                <p>A dynamic educational platform built with React and Bootstrap, featuring real-time
-                                    API data fetching and an integrated shopping cart.
-                                </p>
-                                <div class="tech-tags">
-                                    <span>HTML</span>
-                                    <span>CSS</span>
-                                    <span>JavaScript</span>
-                                    <span>Bootstrap</span>
-                                    <span>React</span>
-                                </div>
-                            </div>
+                        <div class="timeline__body">
+                            <h3>Full-Stack Web Development Intern</h3>
+                            <ul>
+                                <li>Built <strong>Smart Clinic System</strong> — appointment booking, doctor schedules
+                                    and patient records — as the program capstone.</li>
+                                <li>Designed normalized MySQL schemas and secure CRUD flows, then optimized the
+                                    queries behind the booking page.</li>
+                                <li>Worked in PHP and Laravel with an MVC structure and OOP principles.</li>
+                            </ul>
                         </div>
-                        <div class="project-card wow animate__animated animate__fadeInUp">
-                            <a href="https://github.com/HassanTantawy-dev/NTI_Final_Project" class="project-link">
-                                <img src="img/Blue & Orange Modern Medical Clinic Desktop Prototype.png"
-                                    alt="Sign In Page">
-                            </a>
-                            <div class="project-body">
-                                <h4>Smart Clinic System</h4>
-                                <p>A responsive healthcare platform focused on seamless patient appointment bookings and
-                                    dynamic medical service management.</p>
-                                <div class="tech-tags">
-                                    <span>HTML</span>
-                                    <span>CSS</span>
-                                    <span>JavaScript</span>
-                                    <span>Bootstrap</span>
-                                    <span>PHP</span>
-                                    <span>MySQL</span>
-                                </div>
-                            </div>
+                    </li>
+                    <li>
+                        <div class="timeline__meta">
+                            <span class="timeline__date">Nov 2025 — Feb 2026</span>
+                            <span class="timeline__place">Creativa Zagazig · MCIT</span>
                         </div>
-                    </div>
-                </div>
+                        <div class="timeline__body">
+                            <h3>Web Development Intern</h3>
+                            <ul>
+                                <li>Delivered 10+ front-end tasks across HTML, CSS, Bootstrap, JavaScript and React.</li>
+                                <li>Implemented cart state with <strong>react-use-cart</strong> and feedback flows with
+                                    <strong>SweetAlert2</strong> in a React e-commerce app.</li>
+                                <li>Practiced mobile-first layouts, CSS animations and cross-browser fixes.</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- end projects section -->
-
-    <!-- Education Section -->
-    <section class="education-section my-5" id="education">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12 text-center mb-5">
-                    <h2 class="wow animate__animated animate__fadeInUp">Education</h2>
-                </div>
-                <div class="col-md-6 mb-4">
-                    <div class="education-card wow animate__animated animate__fadeInUp" style="height: 100%;">
-                        <h4>🎓 Faculty of Computers and Information</h4>
-                        <p class="institution" style="font-weight: 600; color: #667eea; margin-bottom: 5px;">Zagazig University, Egypt</p>
-                        <p class="period" style="font-size: 0.9rem; color: #777; margin-bottom: 8px;">September 2024 - Present</p>
-                        <p class="grade" style="font-weight: bold; margin-bottom: 8px;">Grade / GPA: 3.4</p>
-                        <p class="details" style="font-size: 0.95rem; line-height: 1.6;">
-                            <strong>Key Coursework:</strong> Data Structures, Algorithms, Object-Oriented Programming (OOP), Database Management Systems (SQL), Operating Systems, Computer Networks.
-                        </p>
+                <div class="edu">
+                    <div>
+                        <p class="eyebrow">Education</p>
+                        <h3>B.Sc. Computer Science — Zagazig University</h3>
+                        <p class="edu__meta">Faculty of Computers and Information · 2023 – 2027 (expected) · GPA 3.4 /
+                            4.0</p>
                     </div>
-                </div>
-                <div class="col-md-6 mb-4">
-                    <div class="education-card wow animate__animated animate__fadeInUp" style="height: 100%;">
-                        <h4>📚 Technical Specializations</h4>
-                        <p class="institution" style="font-weight: 600; color: #764ba2; margin-bottom: 5px;">Full-Stack & Software Engineering</p>
-                        <p class="details" style="font-size: 0.95rem; line-height: 1.6; margin-top: 15px;">
-                            Strong academic foundation combined with practical full-stack capabilities. Dedicated to crafting secure, scalable server-side systems and designing elegant, high-performance client-side interfaces.
-                        </p>
-                    </div>
+                    <p class="edu__courses">
+                        Data Structures · Algorithms · OOP · Databases (MySQL / Oracle SQL) · Operating Systems ·
+                        Computer Networks · Computer Graphics · Big Data (PySpark)
+                    </p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Experience Section -->
-    <section class="experience-section my-5" id="experience">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12 text-center mb-5">
-                    <h2 class="wow animate__animated animate__fadeInUp">Work Experience</h2>
+        <!-- Contact -->
+        <section class="section wrap" id="contact">
+            <div class="contact">
+                <div class="contact__text">
+                    <p class="eyebrow">Contact</p>
+                    <h2>Let's build something</h2>
+                    <p class="section__sub">
+                        Open to internships, junior full-stack roles and freelance work. The fastest way to reach me
+                        is email — I usually reply within a day.
+                    </p>
+                    <ul class="contact__list">
+                        <li>
+                            <span class="contact__label">Email</span>
+                            <a href="mailto:eng.hassantantawy@gmail.com">eng.hassantantawy@gmail.com</a>
+                        </li>
+                        <li>
+                            <span class="contact__label">Phone</span>
+                            <a href="tel:+201229604243">+20 122 960 4243</a>
+                        </li>
+                        <li>
+                            <span class="contact__label">GitHub</span>
+                            <a href="https://github.com/HassanTantawy-dev" target="_blank"
+                                rel="noopener noreferrer">HassanTantawy-dev</a>
+                        </li>
+                        <li>
+                            <span class="contact__label">LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/hassan-tantawy-39ab27363" target="_blank"
+                                rel="noopener noreferrer">hassan-tantawy-39ab27363</a>
+                        </li>
+                    </ul>
                 </div>
-                <div class="col-md-6 mb-4">
-                    <div class="experience-card wow animate__animated animate__fadeInUp" style="height: 100%;">
-                        <h4>👨‍💻 Full-Stack Web Development Intern</h4>
-                        <p class="company" style="font-weight: 600; color: #764ba2; margin-bottom: 5px;">National Telecommunication Institute (NTI)</p>
-                        <p class="period" style="font-size: 0.9rem; color: #777; margin-bottom: 12px;">May 2026 - June 2026</p>
-                        <ul style="padding-left: 20px; font-size: 0.95rem; line-height: 1.7;">
-                            <li>Mastered server-side development using PHP and Laravel, implementing MVC architecture and OOP principles.</li>
-                            <li>Designed and optimized relational databases using MySQL, focusing on normalization, secure CRUD, and efficient queries.</li>
-                            <li>Solidified frontend foundations with HTML5, CSS3, and Bootstrap, bridging them with backend business logic.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-6 mb-4">
-                    <div class="experience-card wow animate__animated animate__fadeInUp" style="height: 100%;">
-                        <h4>👨‍💻 Web Development Intern</h4>
-                        <p class="company" style="font-weight: 600; color: #764ba2; margin-bottom: 5px;">Creativa Hub Zagazig</p>
-                        <p class="period" style="font-size: 0.9rem; color: #777; margin-bottom: 12px;">November 2025 - February 2026</p>
-                        <ul style="padding-left: 20px; font-size: 0.95rem; line-height: 1.7;">
-                            <li>Mastered building interactive, high-performance user interfaces using React.js, JavaScript (ES6+), and Bootstrap.</li>
-                            <li>Implemented functional libraries including use-cart and Sweet Alert to manage state and enhance user interactions.</li>
-                            <li>Developed mobile-first, cross-browser web pages utilizing Animate.css and dynamic layout systems.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Services Section -->
-    <section class="services-section my-5" id="services">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12 text-center mb-5">
-                    <h2 class="wow animate__animated animate__fadeInUp">Services</h2>
-                </div>
-                <div class="col-md-4 mb-4">
-                    <div class="service-card wow animate__animated animate__fadeInUp" data-wow-delay="0.15s" style="height: 100%;">
-                        <h3>🌐</h3>
-                        <h4>Frontend Development</h4>
-                        <p style="font-size: 0.95rem; line-height: 1.6;">Crafting interactive, highly responsive, and pixel-perfect interfaces using React.js, ES6+ JavaScript, Bootstrap, and CSS3 animations.</p>
+                <form class="contact__form" id="contactForm" novalidate>
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" required />
+                        <small class="error" id="nameError"></small>
                     </div>
-                </div>
-                <div class="col-md-4 mb-4">
-                    <div class="service-card wow animate__animated animate__fadeInUp" data-wow-delay="0.25s" style="height: 100%;">
-                        <h3>⚡</h3>
-                        <h4>Backend & API Development</h4>
-                        <p style="font-size: 0.95rem; line-height: 1.6;">Building secure, scalable, and optimized server-side logic and custom content systems using PHP and the robust Laravel framework.</p>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@company.com" required />
+                        <small class="error" id="emailError"></small>
                     </div>
-                </div>
-                <div class="col-md-4 mb-4">
-                    <div class="service-card wow animate__animated animate__fadeInUp" data-wow-delay="0.35s" style="height: 100%;">
-                        <h3>💻</h3>
-                        <h4>Database Engineering</h4>
-                        <p style="font-size: 0.95rem; line-height: 1.6;">Designing, normalizing, and integrating high-performance database architectures with MySQL, focusing on security and optimized queries.</p>
+                    <div class="field">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What is this about?" required />
+                        <small class="error" id="subjectError"></small>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer section  -->
-
-    <section class="footer-section" id="footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12 text-center">
-                    <h2>Contact Me</h2>
-                </div>
-                <form id="contactForm" class="col-md-6 m-auto d-flex flex-column gap-3 mt-4">
-                    <div class="form-group">
-                        <label for="name">Name <span class="required">*</span></label>
-                        <input type="text" class="form-control" id="name" name="name" placeholder="Your Full Name"
-                            required>
-                        <small class="error-message" id="nameError"></small>
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell me a little about it…"
+                            required></textarea>
+                        <small class="error" id="messageError"></small>
                     </div>
-                    <div class="form-group">
-                        <label for="email">Email Address <span class="required">*</span></label>
-                        <input type="email" class="form-control" id="email" name="email"
-                            placeholder="your.email@example.com" required>
-                        <small class="error-message" id="emailError"></small>
-                    </div>
-                    <div class="form-group">
-                        <label for="subject">Subject <span class="required">*</span></label>
-                        <input type="text" class="form-control" id="subject" name="subject"
-                            placeholder="Message Subject" required>
-                        <small class="error-message" id="subjectError"></small>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message <span class="required">*</span></label>
-                        <textarea class="form-control" id="message" name="message" rows="4"
-                            placeholder="Your message here..." required></textarea>
-                        <small class="error-message" id="messageError"></small>
-                    </div>
-                    <button type="submit" class="btn btn-primary mt-3" id="submitBtn">Send Message</button>
-                    <div id="successMessage" class="alert alert-success d-none mt-3" role="alert"></div>
+                    <button class="btn btn--primary btn--block" type="submit" id="submitBtn">Send message</button>
+                    <p class="form__note" id="successMessage" hidden></p>
                 </form>
             </div>
+        </section>
+    </main>
 
-        </div>
-    </section>
-
-
-    <footer>
-        <div class="container bg-secondary text-white mt-5">
-            <div class="row">
-                <div class="col-md-12 text-center py-3">
-                    <p>&copy; 2026 Hassan Tantawy. All rights reserved.</p>
-                </div>
+    <footer class="footer">
+        <div class="wrap footer__inner">
+            <p>© <span id="year">2026</span> Hassan Tantawy · Built from scratch with HTML, CSS and JavaScript.</p>
+            <div class="footer__links">
+                <a href="https://github.com/HassanTantawy-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/hassan-tantawy-39ab27363" target="_blank"
+                    rel="noopener noreferrer">LinkedIn</a>
+                <a href="Hassan_Tantawy_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
             </div>
         </div>
     </footer>
 
-    <!-- End footer section  -->
-
-
-    <!-- Back to Top Button -->
-    <button id="backToTopBtn" aria-label="Back to top" title="Back to top">
-        <i class="fa-solid fa-arrow-up"></i>
+    <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M12 19V6M5 12l7-7 7 7" /></svg>
     </button>
 
-    <!-- bootstrap js -->
-    <script src="js/jquery.slim.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <!-- Font awesome -->
-    <script src="js/all.min.js"></script>
-    <!-- wow js -->
-    <script src="js/wow.min.js"></script>
-    <script>
-        new WOW().init();
-    </script>
-    <!-- main js file -->
-    <script src="js/main2.js?v=20260628"></script>
-    <!-- form handler -->
-    <script src="js/form-handler.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="js/site.js?v=1"></script>
 </body>
 
 </html>
