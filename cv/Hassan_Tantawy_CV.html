@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Hassan Mohamed Tantawy — Full-Stack Web Developer</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 12mm 14mm;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+            font-size: 9.95pt;
+            line-height: 1.32;
+            color: #111827;
+        }
+
+        h1 {
+            font-size: 19pt;
+            margin: 0;
+            color: #0f172a;
+            letter-spacing: 0.2px;
+        }
+
+        .role {
+            font-size: 10.8pt;
+            font-weight: 700;
+            color: #1d4ed8;
+            margin: 1px 0 4px;
+        }
+
+        .contact {
+            font-size: 9.2pt;
+            color: #374151;
+            margin: 0;
+        }
+
+        .sep {
+            color: #9ca3af;
+            padding: 0 3px;
+        }
+
+        h2 {
+            font-size: 9.8pt;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #0f172a;
+            margin: 8px 0 3px;
+            padding-bottom: 1.5px;
+            border-bottom: 1px solid #cbd5e1;
+        }
+
+        p {
+            margin: 0;
+        }
+
+        ul {
+            margin: 1px 0 0;
+            padding-left: 14px;
+        }
+
+        li {
+            margin-bottom: 0.5px;
+        }
+
+        .line {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 4px;
+        }
+
+        .line:first-of-type {
+            margin-top: 2px;
+        }
+
+        .title {
+            font-weight: 700;
+            color: #111827;
+        }
+
+        .dates,
+        .where {
+            font-size: 9.2pt;
+            color: #4b5563;
+            white-space: nowrap;
+        }
+
+        .sub {
+            font-size: 9.2pt;
+            color: #4b5563;
+        }
+
+        .stack {
+            font-size: 9.2pt;
+            font-style: italic;
+            color: #374151;
+        }
+
+        .link {
+            color: #1d4ed8;
+            white-space: nowrap;
+        }
+
+        .skills p {
+            margin-bottom: 1.5px;
+        }
+
+        .skills b {
+            color: #0f172a;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Hassan Mohamed Tantawy</h1>
+        <p class="role">Full-Stack Web Developer</p>
+        <p class="contact">
+            Bilbeis, Ash-Sharqia, Egypt<span class="sep">|</span>+20 122 960 4243<span class="sep">|</span>eng.hassantantawy@gmail.com<br />
+            <a class="link" style="color:#1d4ed8; text-decoration:none" href="https://www.linkedin.com/in/hassan-tantawy-39ab27363">linkedin.com/in/hassan-tantawy-39ab27363</a><span class="sep">|</span><a class="link" style="color:#1d4ed8; text-decoration:none" href="https://github.com/HassanTantawy-dev">github.com/HassanTantawy-dev</a><span class="sep">|</span><a class="link" style="color:#1d4ed8; text-decoration:none" href="https://hassantantawy-dev.github.io/portfolio-project/">hassantantawy-dev.github.io/portfolio-project</a>
+        </p>
+    </header>
+
+    <h2>Summary</h2>
+    <p>
+        Third-year Computer Science student at Zagazig University and full-stack web developer. I build complete
+        web applications — React on the front end, PHP/Laravel and MySQL on the back end — from the first
+        interface to a deployed URL. Six shipped projects, including an astronaut health-monitoring console built
+        for the NASA Space Apps Challenge 2026. Looking for an internship or junior role where I can own real
+        features.
+    </p>
+
+    <h2>Education</h2>
+    <div class="line">
+        <span class="title">Zagazig University — Faculty of Computers and Information</span>
+        <span class="dates">2023 – Expected 2027</span>
+    </div>
+    <p class="sub">B.Sc. Computer Science · Third year · GPA 3.4 / 4.0</p>
+    <p class="sub">
+        <b>Coursework:</b> Data Structures, Algorithms, Object-Oriented Programming, Database Management Systems
+        (MySQL / Oracle SQL), Operating Systems, Computer Networks, Computer Graphics, Discrete Mathematics.
+    </p>
+
+    <h2>Experience</h2>
+
+    <div class="line">
+        <span class="title">Full-Stack Web Development Intern — National Telecommunication Institute (NTI)</span>
+        <span class="dates">May 2026 – Jun 2026</span>
+    </div>
+    <ul>
+        <li>Built <b>Smart Clinic System</b>, a clinic management platform with appointment booking, doctor
+            schedules and patient records, delivered as the program capstone.</li>
+        <li>Designed normalized MySQL schemas with secure CRUD operations and optimized queries behind the
+            booking flow.</li>
+        <li>Applied MVC architecture and OOP principles in PHP and Laravel across the server-side layers.</li>
+    </ul>
+
+    <div class="line">
+        <span class="title">Web Development Intern — Creativa Zagazig (Ministry of Communications and IT)</span>
+        <span class="dates">Nov 2025 – Feb 2026</span>
+    </div>
+    <ul>
+        <li>Delivered 10+ weekly front-end tasks in React 19 and ES6+ JavaScript, from static pages to
+            interactive components.</li>
+        <li>Implemented cart state with <b>react-use-cart</b> and user feedback with <b>SweetAlert2</b> in a React
+            e-commerce application.</li>
+        <li>Built mobile-first, cross-browser layouts with Bootstrap and CSS animations (Animate.css).</li>
+    </ul>
+
+    <h2>Projects</h2>
+
+    <div class="line">
+        <span class="title">AstroSync — Astronaut Health Monitoring <span class="stack">| React 19, TypeScript,
+                Tailwind, tRPC, Drizzle, MySQL</span></span>
+        <span class="where">NASA Space Apps 2026</span>
+    </div>
+    <ul>
+        <li>Team-built console with per-crew baselines, deviation alerts and a cited source for every clinical
+            threshold. <a class="link" style="color:#1d4ed8; text-decoration:none" href="https://github.com/HassanTantawy-dev/AstroSync">github.com/HassanTantawy-dev/AstroSync</a></li>
+    </ul>
+
+    <div class="line">
+        <span class="title">Courses Platform — E-Learning Application <span class="stack">| React 19, React
+                Router 7, Axios, Context</span></span>
+    </div>
+    <ul>
+        <li>Course catalogue with categories and search, course detail pages, reviews, cart and checkout; data
+            layer served from a local JSON dataset through Axios and Context — no backend required.
+            <a class="link" style="color:#1d4ed8; text-decoration:none" href="https://github.com/HassanTantawy-dev/Courses-platform">github.com/HassanTantawy-dev/Courses-platform</a></li>
+    </ul>
+
+    <div class="line">
+        <span class="title">AI Resume Builder <span class="stack">| React, JavaScript, Bootstrap</span></span>
+    </div>
+    <ul>
+        <li>Form-driven resume builder with live preview and print-ready A4 PDF export, dynamic file naming and
+            page-break protection. <a class="link" style="color:#1d4ed8; text-decoration:none" href="https://github.com/HassanTantawy-dev/ai-resume-builder">github.com/HassanTantawy-dev/ai-resume-builder</a></li>
+    </ul>
+
+    <div class="line">
+        <span class="title">Luli Kids — E-Commerce Storefront <span class="stack">| HTML5, CSS3, JavaScript
+                (ES6+), Bootstrap</span></span>
+    </div>
+    <ul>
+        <li>Kids' clothing store with catalogue, cart, wishlist and account pages; deployed on GitHub Pages.
+            <a class="link" style="color:#1d4ed8; text-decoration:none" href="https://hassantantawy-dev.github.io/E-Commerce/">hassantantawy-dev.github.io/E-Commerce</a></li>
+    </ul>
+
+    <div class="line">
+        <span class="title">Personal Portfolio <span class="stack">| HTML5, CSS3, JavaScript</span></span>
+    </div>
+    <ul>
+        <li>Responsive single-page portfolio with dark mode, scroll progress and an EmailJS contact form.
+            <a class="link" style="color:#1d4ed8; text-decoration:none" href="https://hassantantawy-dev.github.io/portfolio-project/">hassantantawy-dev.github.io/portfolio-project</a></li>
+    </ul>
+
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <p><b>Languages:</b> JavaScript (ES6+), PHP, SQL, C++, Python, Java</p>
+        <p><b>Frontend:</b> React 19, React Router, Tailwind CSS, Bootstrap, HTML5, CSS3, Responsive Design</p>
+        <p><b>Backend:</b> Laravel, PHP (MVC, OOP), REST APIs, MySQL, Axios, React Context</p>
+        <p><b>Tools:</b> Git, GitHub, VS Code, Postman &nbsp;·&nbsp; <b>Data:</b> PySpark, MapReduce, HDFS (basics)</p>
+    </div>
+
+    <h2>Training &amp; Activities</h2>
+    <ul>
+        <li>Web Development Diploma (84 hours) — Mahara Tech · ITI</li>
+        <li>Full-Stack Web Development — National Telecommunication Institute (NTI), 2026</li>
+        <li>Front-End Track (HTML → React) — Creativa Zagazig, MCIT, 2025 – 2026</li>
+        <li>NASA Space Apps Challenge 2026 — participant, team AstroSync</li>
+    </ul>
+
+</body>
+
+</html>
