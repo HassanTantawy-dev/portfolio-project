@@ -54,4 +54,4 @@ img/                        portrait and project previews
 
 ---
 
-**Hassan Tantawy** · [GitHub](https://github.com/HassanTantawy-dev) · [LinkedIn](https://www.linkedin.com/in/hassan-tantawy-39ab27363) · eng.hassantantawy@gmail.com
+**Hassan Tantawy** · [GitHub](https://github.com/HassanTantawy-dev) · [LinkedIn](https://www.linkedin.com/in/hassantantawy) · eng.hassantantawy@gmail.com
