@@ -205,16 +205,37 @@
             submitBtn.disabled = true;
             submitBtn.textContent = "Sending…";
 
+            function mailtoLink() {
+                var subject = encodeURIComponent(
+                    fields.subject.value.trim() || "Message from your portfolio"
+                );
+                var body = encodeURIComponent(
+                    "Name: " + fields.name.value.trim() + "\n" +
+                    "Email: " + fields.email.value.trim() + "\n\n" +
+                    fields.message.value.trim()
+                );
+                return "mailto:eng.hassantantawy@gmail.com?subject=" + subject + "&body=" + body;
+            }
+
             function done(message, isError) {
-                note.textContent = message;
+                note.textContent = message + " ";
                 note.hidden = false;
                 note.classList.toggle("is-error", Boolean(isError));
+
+                if (isError) {
+                    var link = document.createElement("a");
+                    link.href = mailtoLink();
+                    link.className = "form__link";
+                    link.textContent = "Send it by email instead";
+                    note.appendChild(link);
+                }
+
                 submitBtn.disabled = false;
                 submitBtn.textContent = "Send message";
             }
 
             if (typeof emailjs === "undefined") {
-                done("Could not reach the mail service. Email me directly at eng.hassantantawy@gmail.com.", true);
+                done("The mail service did not load.", true);
                 return;
             }
 
@@ -227,7 +248,7 @@
                 })
                 .catch(function (error) {
                     console.error("EmailJS failed:", error);
-                    done("Something went wrong. Email me directly at eng.hassantantawy@gmail.com.", true);
+                    done("Something went wrong while sending.", true);
                 });
         });
     }

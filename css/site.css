@@ -946,6 +946,13 @@ html[data-theme="dark"] .theme .ico--moon {
     color: #e5484d;
 }
 
+.form__link {
+    color: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 /* Footer ------------------------------------------------------------------ */
 
 .footer {
